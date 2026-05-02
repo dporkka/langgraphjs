@@ -30,7 +30,7 @@
   "author": "LangChain",
   "license": "MIT",
   "dependencies": {
-    "uuid": "^10.0.0"
+    "uuid": "^14.0.0"
   },
   "peerDependencies": {
     "@langchain/core": "^1.0.1"
@@ -50,7 +50,7 @@
     "eslint-plugin-no-instanceof": "^1.0.1",
     "eslint-plugin-prettier": "^4.2.1",
     "prettier": "^2.8.3",
-    "rollup": "^4.37.0",
+    "rollup": "^4.59.0",
     "tsx": "^4.19.3",
     "typescript": "^4.9.5 || ^5.4.5",
     "vitest": "^3.2.4"
