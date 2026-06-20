@@ -19,7 +19,7 @@
   "dependencies": {
     "p-queue": "^6.6.2",
     "p-retry": "4",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@langchain/core": "^1.0.1",
@@ -42,7 +42,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "typescript": "^4.9.5 || ^5.4.5",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.9"
   },
   "peerDependencies": {
     "@langchain/core": "^1.0.1",
