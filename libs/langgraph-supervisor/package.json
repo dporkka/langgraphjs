@@ -30,7 +30,7 @@
   "author": "LangChain",
   "license": "MIT",
   "dependencies": {
-    "uuid": "^10.0.0",
+    "uuid": "^14.0.1",
     "zod": "^3.25.32"
   },
   "peerDependencies": {
@@ -56,7 +56,7 @@
     "tsx": "^4.19.3",
     "turbo": "^2.5.4",
     "typescript": "^4.9.5 || ^5.4.5",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.9"
   },
   "publishConfig": {
     "access": "public",
